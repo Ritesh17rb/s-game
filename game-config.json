@@ -1,0 +1,245 @@
+{
+  "industries": [
+    {
+      "id": "fast-food",
+      "name": "Fast Food Chain",
+      "icon": "bi-shop",
+      "description": "Manage a busy fast food restaurant with high customer volume and tight margins",
+      "roles": [
+        {
+          "id": "store-manager",
+          "name": "Store Manager",
+          "description": "Oversee daily operations, staff, and customer satisfaction",
+          "startingKPIs": {
+            "budget": 50000,
+            "sales": 0,
+            "customerSatisfaction": 75,
+            "staffMorale": 70,
+            "inventory": 80,
+            "reputation": 60,
+            "efficiency": 65
+          }
+        },
+        {
+          "id": "regional-manager",
+          "name": "Regional Manager",
+          "description": "Manage multiple locations and strategic decisions",
+          "startingKPIs": {
+            "budget": 200000,
+            "sales": 0,
+            "customerSatisfaction": 70,
+            "staffMorale": 65,
+            "inventory": 75,
+            "reputation": 65,
+            "efficiency": 60
+          }
+        }
+      ],
+      "npcs": [
+        {
+          "id": "head-chef",
+          "name": "Marcus",
+          "role": "Head Chef",
+          "personality": "Perfectionist, passionate about food quality",
+          "avatar": "👨‍🍳"
+        },
+        {
+          "id": "shift-supervisor",
+          "name": "Sarah",
+          "role": "Shift Supervisor",
+          "personality": "Organized, detail-oriented, sometimes stressed",
+          "avatar": "👩‍💼"
+        },
+        {
+          "id": "cashier",
+          "name": "Jake",
+          "role": "Cashier",
+          "personality": "Friendly, young, eager to learn",
+          "avatar": "👨‍💻"
+        },
+        {
+          "id": "supplier",
+          "name": "Mr. Rodriguez",
+          "role": "Food Supplier",
+          "personality": "Business-minded, negotiable",
+          "avatar": "🚚"
+        },
+        {
+          "id": "customer-regular",
+          "name": "Mrs. Chen",
+          "role": "Regular Customer",
+          "personality": "Loyal but demanding",
+          "avatar": "👵"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "name": "Retail Store",
+      "icon": "bi-bag-check",
+      "description": "Run a retail outlet with inventory, sales, and customer service challenges",
+      "roles": [
+        {
+          "id": "store-manager",
+          "name": "Store Manager",
+          "description": "Handle day-to-day store operations and team management",
+          "startingKPIs": {
+            "budget": 60000,
+            "sales": 0,
+            "customerSatisfaction": 70,
+            "staffMorale": 65,
+            "inventory": 85,
+            "reputation": 55,
+            "efficiency": 60
+          }
+        }
+      ],
+      "npcs": [
+        {
+          "id": "assistant-manager",
+          "name": "Emily",
+          "role": "Assistant Manager",
+          "personality": "Ambitious, sometimes overeager",
+          "avatar": "👩"
+        },
+        {
+          "id": "sales-associate",
+          "name": "David",
+          "role": "Sales Associate",
+          "personality": "Charismatic, great with customers",
+          "avatar": "👨"
+        },
+        {
+          "id": "stock-clerk",
+          "name": "Tommy",
+          "role": "Stock Clerk",
+          "personality": "Quiet, reliable, hardworking",
+          "avatar": "🧑"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel Management",
+      "icon": "bi-building",
+      "description": "Oversee hotel operations, guest satisfaction, and staff coordination",
+      "roles": [
+        {
+          "id": "general-manager",
+          "name": "General Manager",
+          "description": "Manage all hotel departments and guest experiences",
+          "startingKPIs": {
+            "budget": 150000,
+            "sales": 0,
+            "customerSatisfaction": 80,
+            "staffMorale": 70,
+            "inventory": 70,
+            "reputation": 70,
+            "efficiency": 65
+          }
+        }
+      ],
+      "npcs": [
+        {
+          "id": "front-desk",
+          "name": "Lisa",
+          "role": "Front Desk Manager",
+          "personality": "Professional, calm under pressure",
+          "avatar": "👩‍💼"
+        },
+        {
+          "id": "housekeeping",
+          "name": "Maria",
+          "role": "Housekeeping Supervisor",
+          "personality": "Meticulous, caring",
+          "avatar": "👩‍🔧"
+        },
+        {
+          "id": "chef",
+          "name": "Chef Antoine",
+          "role": "Executive Chef",
+          "personality": "Creative, temperamental",
+          "avatar": "👨‍🍳"
+        }
+      ]
+    }
+  ],
+  "difficulties": [
+    {
+      "id": "training",
+      "name": "Training Mode",
+      "description": "Learn the basics with guided scenarios and helpful hints",
+      "daysToComplete": 5,
+      "eventFrequency": "low",
+      "consequenceSeverity": 0.5
+    },
+    {
+      "id": "normal",
+      "name": "Normal",
+      "description": "Balanced challenge with realistic scenarios",
+      "daysToComplete": 7,
+      "eventFrequency": "medium",
+      "consequenceSeverity": 1.0
+    },
+    {
+      "id": "challenging",
+      "name": "Challenging",
+      "description": "High-pressure situations requiring strategic thinking",
+      "daysToComplete": 10,
+      "eventFrequency": "high",
+      "consequenceSeverity": 1.5
+    },
+    {
+      "id": "expert",
+      "name": "Expert",
+      "description": "Complex scenarios with multiple stakeholders and tough decisions",
+      "daysToComplete": 14,
+      "eventFrequency": "very-high",
+      "consequenceSeverity": 2.0
+    }
+  ],
+  "kpiDescriptions": {
+    "budget": {
+      "name": "Budget",
+      "icon": "bi-cash-stack",
+      "description": "Available funds for operations",
+      "unit": "$"
+    },
+    "sales": {
+      "name": "Sales",
+      "icon": "bi-graph-up",
+      "description": "Revenue generated",
+      "unit": "$"
+    },
+    "customerSatisfaction": {
+      "name": "Customer Satisfaction",
+      "icon": "bi-emoji-smile",
+      "description": "How happy your customers are",
+      "unit": "%"
+    },
+    "staffMorale": {
+      "name": "Staff Morale",
+      "icon": "bi-people",
+      "description": "Employee happiness and motivation",
+      "unit": "%"
+    },
+    "inventory": {
+      "name": "Inventory",
+      "icon": "bi-box-seam",
+      "description": "Stock levels",
+      "unit": "%"
+    },
+    "reputation": {
+      "name": "Reputation",
+      "icon": "bi-star",
+      "description": "Public perception of your business",
+      "unit": "%"
+    },
+    "efficiency": {
+      "name": "Efficiency",
+      "icon": "bi-speedometer2",
+      "description": "Operational effectiveness",
+      "unit": "%"
+    }
+  }
+}
